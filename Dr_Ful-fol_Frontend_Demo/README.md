@@ -5,7 +5,7 @@
  A clickable **frontend-only** demo of the Dr. Ful‑fol crop care app, with three user types (**Farmer**, **Food Expert**, **Admin**) and dummy data.
 
  There is **no backend**: all data lives in browser(localStorage), so it survives a refresh but is **not shared between devices or browsers**.
- ** The project code is written with help of claude ai **
+
 ---
 
 
@@ -157,6 +157,10 @@ src/
 
 ## 6. Tech stack
 React 18 · TypeScript · Vite 5 · Tailwind CSS 3 · React Router 6 · lucide-react icons.
+
+
+## Chatbot help
+ ** The project code is written with help of claude ai **
 
 ## 7. Troubleshooting
 - **`npm` not found** → install Node.js (step 1) and open a new terminal.
