@@ -5,7 +5,7 @@
  A clickable **frontend-only** demo of the Dr. Ful‑fol crop care app, with three user types (**Farmer**, **Food Expert**, **Admin**) and dummy data.
 
  There is **no backend**: all data lives in browser(localStorage), so it survives a refresh but is **not shared between devices or browsers**.
- [the project code is written with help of claude ai]
+ ** The project code is written with help of claude ai **
 ---
 
 
