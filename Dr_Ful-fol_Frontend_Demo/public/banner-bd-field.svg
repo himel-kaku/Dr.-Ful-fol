@@ -1,0 +1,173 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 480" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Illustration: a Bangladeshi farmer standing in a green paddy field with palm trees, a village hut and a river">
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#BFE6EE"/>
+      <stop offset="0.75" stop-color="#EAF6F0"/>
+    </linearGradient>
+    <linearGradient id="field1" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#7CC26E"/>
+      <stop offset="1" stop-color="#4FA352"/>
+    </linearGradient>
+    <linearGradient id="field2" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#5DB25A"/>
+      <stop offset="1" stop-color="#2E8B57"/>
+    </linearGradient>
+    <linearGradient id="field3" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3E9A57"/>
+      <stop offset="1" stop-color="#1F6B45"/>
+    </linearGradient>
+    <linearGradient id="water" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#9FD3E0"/>
+      <stop offset="1" stop-color="#C8EAF0"/>
+    </linearGradient>
+    <pattern id="lungi" width="14" height="14" patternUnits="userSpaceOnUse">
+      <rect width="14" height="14" fill="#2F6E8E"/>
+      <rect width="14" height="3" fill="#1F4E6B"/>
+      <rect width="3" height="14" fill="#1F4E6B"/>
+      <rect x="7" width="2" height="14" fill="#5FA3C2" opacity="0.7"/>
+    </pattern>
+    <pattern id="gamcha" width="10" height="10" patternUnits="userSpaceOnUse">
+      <rect width="10" height="10" fill="#E9E4D8"/>
+      <rect width="10" height="3" fill="#C2453B"/>
+      <rect width="3" height="10" fill="#C2453B" opacity="0.8"/>
+    </pattern>
+  </defs>
+
+  <!-- sky -->
+  <rect width="1200" height="480" fill="url(#sky)"/>
+  <circle cx="1010" cy="95" r="95" fill="#FFF3C9" opacity="0.6"/>
+  <circle cx="1010" cy="95" r="52" fill="#FFD27A"/>
+  <g fill="#FFFFFF" opacity="0.9">
+    <ellipse cx="210" cy="80" rx="70" ry="20"/>
+    <ellipse cx="260" cy="68" rx="48" ry="22"/>
+    <ellipse cx="640" cy="60" rx="80" ry="18"/>
+    <ellipse cx="690" cy="50" rx="44" ry="18"/>
+  </g>
+  <!-- birds -->
+  <g fill="none" stroke="#14412F" stroke-width="2.5" stroke-linecap="round">
+    <path d="M520 120 q8 -8 16 0 q8 -8 16 0"/>
+    <path d="M560 100 q6 -6 12 0 q6 -6 12 0"/>
+  </g>
+
+  <!-- distant village tree line -->
+  <path d="M0 250 C60 215 110 225 160 230 C220 200 270 210 330 228 C400 205 460 215 520 232 C600 210 680 214 740 230 C820 205 900 212 960 228 C1040 208 1120 215 1200 230 L1200 268 L0 268 Z" fill="#2E7A4F"/>
+  <path d="M0 255 C80 238 150 245 230 250 C320 236 420 242 520 252 C640 238 760 244 880 252 C980 240 1090 244 1200 250 L1200 270 L0 270 Z" fill="#256C45"/>
+
+  <!-- palm trees -->
+  <g stroke-linecap="round">
+    <path d="M96 258 C100 210 104 170 112 130" stroke="#6B5236" stroke-width="7" fill="none"/>
+    <g fill="#2E8B57">
+      <path d="M112 130 C80 118 60 126 44 142 C70 132 92 134 112 134 Z"/>
+      <path d="M112 130 C140 112 166 116 182 130 C156 124 134 128 112 134 Z"/>
+      <path d="M112 130 C100 100 104 86 116 72 C114 94 118 112 114 132 Z"/>
+      <path d="M112 130 C90 140 78 160 76 176 C88 158 100 146 114 136 Z"/>
+      <path d="M112 130 C136 142 148 160 150 178 C138 160 126 148 110 136 Z"/>
+    </g>
+    <path d="M1100 262 C1096 214 1090 176 1080 140" stroke="#6B5236" stroke-width="7" fill="none"/>
+    <g fill="#2E8B57">
+      <path d="M1080 140 C1050 126 1028 132 1012 148 C1038 140 1060 142 1080 144 Z"/>
+      <path d="M1080 140 C1108 122 1134 126 1150 140 C1124 134 1102 138 1080 144 Z"/>
+      <path d="M1080 140 C1070 112 1074 96 1086 82 C1084 104 1086 122 1082 142 Z"/>
+      <path d="M1080 140 C1058 152 1048 170 1046 186 C1058 168 1068 156 1082 146 Z"/>
+      <path d="M1080 140 C1102 152 1114 170 1116 188 C1104 170 1092 158 1078 146 Z"/>
+    </g>
+    <!-- betel-nut palms -->
+    <path d="M300 256 L304 150" stroke="#7A6448" stroke-width="4"/>
+    <g fill="#3E9A57"><path d="M304 150 c-26 -6 -40 4 -46 16 c16 -8 30 -10 46 -12z"/><path d="M304 150 c26 -10 40 -2 48 10 c-16 -6 -32 -6 -48 -6z"/><path d="M304 150 c-6 -22 0 -36 10 -44 c-4 16 -4 30 -8 46z"/></g>
+    <path d="M340 258 L342 170" stroke="#7A6448" stroke-width="4"/>
+    <g fill="#3E9A57"><path d="M342 170 c-22 -6 -34 2 -40 14 c14 -8 26 -8 40 -10z"/><path d="M342 170 c22 -8 34 0 40 10 c-14 -4 -26 -4 -40 -4z"/></g>
+  </g>
+
+  <!-- village hut with tin roof -->
+  <g>
+    <rect x="170" y="214" width="92" height="44" fill="#C9A77C"/>
+    <rect x="204" y="230" width="22" height="28" fill="#7A5A3A"/>
+    <polygon points="158,218 216,186 274,218" fill="#9AA7AD"/>
+    <polygon points="158,218 216,186 216,196 170,220" fill="#B7C2C6"/>
+  </g>
+
+  <!-- river -->
+  <path d="M0 268 C200 260 380 274 600 268 C820 262 1000 274 1200 266 L1200 286 C1000 294 820 282 600 288 C380 294 200 280 0 288 Z" fill="url(#water)"/>
+  <!-- boat -->
+  <g>
+    <path d="M520 272 C540 284 600 284 622 272 L612 270 C590 278 550 278 530 270 Z" fill="#6B4A2E"/>
+    <path d="M572 272 L572 246" stroke="#6B4A2E" stroke-width="2"/>
+  </g>
+
+  <!-- paddy field bands -->
+  <path d="M0 286 L1200 282 L1200 330 L0 340 Z" fill="url(#field1)"/>
+  <path d="M0 340 L1200 330 L1200 395 L0 410 Z" fill="url(#field2)"/>
+  <path d="M0 410 L1200 395 L1200 480 L0 480 Z" fill="url(#field3)"/>
+  <!-- bunds (ail) -->
+  <g stroke="#B08A5A" stroke-width="5" fill="none" opacity="0.85" stroke-linecap="round">
+    <path d="M0 340 L1200 330"/>
+    <path d="M0 410 L1200 395"/>
+    <path d="M420 286 L300 480"/>
+  </g>
+  <!-- crop rows converging -->
+  <g stroke="#2B7A48" stroke-width="2" opacity="0.55">
+    <path d="M40 288 L-120 480"/><path d="M110 288 L0 480"/><path d="M180 288 L110 480"/><path d="M250 288 L220 480"/>
+    <path d="M500 286 L520 480"/><path d="M570 286 L630 480"/><path d="M640 286 L740 480"/><path d="M710 285 L850 480"/>
+    <path d="M780 285 L960 480"/><path d="M850 285 L1070 480"/><path d="M920 284 L1180 480"/><path d="M990 284 L1290 480"/>
+  </g>
+
+  <!-- heron -->
+  <g transform="translate(372 352)">
+    <ellipse cx="0" cy="0" rx="14" ry="8" fill="#FFFFFF"/>
+    <path d="M10 -4 C16 -18 14 -26 20 -30" stroke="#FFFFFF" stroke-width="4" fill="none" stroke-linecap="round"/>
+    <path d="M20 -30 L30 -28" stroke="#E0A33A" stroke-width="2.5"/>
+    <path d="M-2 8 L-4 22 M4 8 L4 22" stroke="#E0A33A" stroke-width="2"/>
+  </g>
+
+  <!-- farmer -->
+  <g transform="translate(830 230)">
+    <!-- legs / lungi -->
+    <path d="M-30 120 L-36 210 L36 210 L30 120 Z" fill="url(#lungi)"/>
+    <path d="M-36 210 L36 210" stroke="#1F4E6B" stroke-width="3"/>
+    <!-- shirt (fatua) -->
+    <path d="M-38 60 C-38 44 -26 36 0 36 C26 36 38 44 38 60 L34 126 L-34 126 Z" fill="#F2F4EE"/>
+    <path d="M0 40 L0 70" stroke="#C9CEC4" stroke-width="2"/>
+    <!-- gamcha over shoulder -->
+    <path d="M-30 44 C-16 62 4 70 22 70 L30 92 C8 92 -16 80 -36 58 Z" fill="url(#gamcha)"/>
+    <!-- left arm holding seedlings -->
+    <path d="M-36 56 C-50 80 -54 98 -44 112" stroke="#8D5A3B" stroke-width="13" fill="none" stroke-linecap="round"/>
+    <g stroke="#3E9A57" stroke-width="3" stroke-linecap="round">
+      <path d="M-46 112 L-58 78"/><path d="M-44 112 L-48 72"/><path d="M-42 112 L-36 76"/><path d="M-45 112 L-66 86"/>
+    </g>
+    <path d="M-50 112 L-38 112 L-40 126 L-48 126 Z" fill="#7A5A3A"/>
+    <!-- right arm with sickle -->
+    <path d="M36 56 C50 78 54 96 50 112" stroke="#8D5A3B" stroke-width="13" fill="none" stroke-linecap="round"/>
+    <path d="M50 112 L56 130" stroke="#6B4A2E" stroke-width="5" stroke-linecap="round"/>
+    <path d="M56 130 C78 128 86 108 76 94 C78 110 70 120 58 124 Z" fill="#9AA7AD"/>
+    <!-- neck & head -->
+    <rect x="-8" y="22" width="16" height="16" fill="#7E4F33"/>
+    <ellipse cx="0" cy="8" rx="20" ry="22" fill="#8D5A3B"/>
+    <path d="M-12 22 C-6 30 6 30 12 22 C8 34 -8 34 -12 22 Z" fill="#2B2B2B" opacity="0.85"/>
+    <circle cx="-7" cy="6" r="2.2" fill="#2B1B12"/>
+    <circle cx="7" cy="6" r="2.2" fill="#2B1B12"/>
+    <path d="M-5 16 Q0 19 5 16" stroke="#5A3522" stroke-width="2" fill="none" stroke-linecap="round"/>
+    <!-- bamboo hat (mathal) -->
+    <ellipse cx="0" cy="-8" rx="62" ry="12" fill="#D8B06A"/>
+    <path d="M-56 -10 L0 -46 L56 -10 Z" fill="#E6C27F"/>
+    <g stroke="#B88E4C" stroke-width="2" fill="none">
+      <path d="M-40 -14 L0 -40 L40 -14"/>
+      <path d="M-22 -12 L0 -34 L22 -12"/>
+      <path d="M0 -46 L0 -10"/>
+    </g>
+  </g>
+
+  <!-- foreground paddy blades -->
+  <g stroke="#1B5E3B" stroke-width="3" stroke-linecap="round" fill="none">
+    <path d="M20 480 C22 455 18 440 10 430"/><path d="M28 480 C30 452 36 440 44 432"/><path d="M60 480 C58 458 52 446 44 440"/>
+    <path d="M140 480 C142 455 138 440 130 430"/><path d="M148 480 C150 452 156 440 164 432"/><path d="M180 480 C178 458 172 446 164 440"/>
+    <path d="M640 480 C642 455 638 440 630 430"/><path d="M648 480 C650 452 656 440 664 432"/><path d="M680 480 C678 458 672 446 664 440"/>
+    <path d="M760 480 C762 452 758 440 750 432"/><path d="M790 480 C792 450 798 438 806 430"/>
+  </g>
+  <g stroke="#2E8B57" stroke-width="4" stroke-linecap="round" fill="none">
+    <path d="M800 480 C802 450 796 432 786 420"/><path d="M812 480 C812 446 818 430 828 418"/><path d="M824 480 C826 448 820 428 810 414"/>
+    <path d="M836 480 C838 446 846 430 856 420"/><path d="M848 480 C848 450 842 432 832 422"/><path d="M860 480 C862 448 870 434 880 426"/>
+    <path d="M872 480 C870 452 864 438 856 430"/><path d="M818 480 C820 456 806 440 796 434"/><path d="M842 480 C844 452 852 440 864 432"/>
+    <path d="M900 480 C902 455 898 440 890 430"/><path d="M908 480 C910 452 916 440 924 432"/><path d="M940 480 C938 458 932 446 924 440"/>
+    <path d="M1100 480 C1102 455 1098 440 1090 430"/><path d="M1108 480 C1110 452 1116 440 1124 432"/><path d="M1150 480 C1148 458 1142 446 1134 440"/>
+  </g>
+</svg>
