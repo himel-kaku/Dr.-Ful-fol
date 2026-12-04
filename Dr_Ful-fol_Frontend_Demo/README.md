@@ -159,11 +159,12 @@ src/
 React 18 · TypeScript · Vite 5 · Tailwind CSS 3 · React Router 6 · lucide-react icons.
 
 
-## Chatbot help
- ** The project code is written with help of claude ai **
-
 ## 7. Troubleshooting
 - **`npm` not found** → install Node.js (step 1) and open a new terminal.
 - **Port 5173 already in use** → `npm run dev -- --port 5174`.
 - **Old data / something looks stuck** → Demo tools → *Reset demo data* (or clear the site’s storage in the browser).
 - **Uploaded photos disappear after many uploads** → browser storage is limited (about 5 MB); reset the demo.
+
+## Chatbot help
+ ** The project code is written with help of claude ai **
+
